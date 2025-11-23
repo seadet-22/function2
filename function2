@@ -1,0 +1,23 @@
+//İstifadəçidən bir ədəd alın və onun faktorialını tapın.  
+#include <iostream>
+using namespace std;
+
+void faktorial(int n) {
+    int hasil = 1;
+
+    for (int i = 1; i <= n; i++) {
+        hasil *= i;
+    }
+
+    cout << n << "! = " << hasil << endl;
+}
+
+int main() {
+    int a;
+    cout << "Eded daxil edin: ";
+    cin >> a;
+
+    faktorial(a);
+
+    return 0;
+}
